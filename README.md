@@ -225,39 +225,41 @@ Hello! I'm **Sharvary**, a Computer Technology student passionate about building
 ---
 
 
+
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sharvary-sapkal-057aa6354/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
 
-  <a href="https://github.com/Swarali-1512">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<a href="https://www.linkedin.com/in/sharvary-sapkal-057aa6354/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-  <a href="mailto:YOUR_EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<a href="https://github.com/Swarali-1512">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
+<a href="mailto:sharvarysapkal1512@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-  <a href="https://github.com/Swarali-1512/Swarali-1512/blob/main/Sharvary_Sapkal_Resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-View%20CV-6E40C9?style=for-the-badge&logo=readthedocs&logoColor=white"/>
-  </a>
+<a href="https://www.instagram.com/sharvary_sapkal/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Swarali-1512/Swarali-1512/blob/main/Sharvary_Sapkal_Resume.pdf">
+<img src="https://img.shields.io/badge/Resume-View%20CV-6E40C9?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+</a>
+
 </p>
-
----
 
 <div align="center">
 
-### 💌 Open to Opportunities
+**💼 Open to Software Developer Internships & Opportunities**
 
-Interested in software development internships, collaborations and exciting projects.
+*Let's connect, collaborate and build something meaningful!*
 
 </div>
+
 
 
 </div>
