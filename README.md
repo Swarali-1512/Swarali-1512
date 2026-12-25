@@ -62,46 +62,35 @@ Hello! I'm **Sharvary**, a Computer Technology student passionate about building
 
 ---
 
-## 🛠️ Technical Arsenal
+
+## 🛠️ Technical Stack
 
 ### Programming Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark" />
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp" />
 </p>
 
 ### Frontend Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,materialui&theme=dark" />
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,materialui" />
 </p>
 
-### Backend Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=flask&theme=dark" />
+### Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,mysql,sqlite,firebase" />
 </p>
 
-### Databases
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase&theme=dark" />
+### AI, Data & Computer Vision
+<p>
+  <img src="https://img.shields.io/badge/YOLO-Computer%20Vision-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/OpenCV-Image%20Processing-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/Power%20BI-Data%20Analytics-111827?style=flat-square" />
 </p>
 
-### AI & Computer Vision
-
-<p align="center">
-<img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/YOLOv8-Object%20Detection-00FFFF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OCR-Text%20Recognition-6E40C9?style=for-the-badge" />
+### Tools & Design
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
 </p>
-
-### Developer Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
-</p>
-
 ---
 
 ## 🚀 Featured Projects
@@ -226,40 +215,26 @@ Hello! I'm **Sharvary**, a Computer Technology student passionate about building
 
 
 
+
 ## 🤝 Let's Connect
 
 <p align="center">
-
-<a href="https://www.linkedin.com/in/sharvary-sapkal-057aa6354/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Swarali-1512">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:sharvarysapkal1512@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/sharvary_sapkal/">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Swarali-1512/Swarali-1512/blob/main/Sharvary_Sapkal_Resume.pdf">
-  <img src="https://img.shields.io/badge/Resume-View%20CV-6E40C9?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
-</a>
-
+  <a href="mailto:sharvarysapkal1512@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/sharvary-sapkal-057aa6354/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
-<div align="center">
-
-**💼 Open to Software Developer Internships & Opportunities**
-
-*Let's connect, collaborate and build something meaningful!*
-
-</div>
-
+<p align="center">
+  <a href="https://github.com/Swarali-1512">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/Swarali-1512/Swarali-1512/blob/main/Sharvary_Sapkal_Resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-View%20CV-6C5CE7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
+  </a>
+</p>
 
 
 </div>
