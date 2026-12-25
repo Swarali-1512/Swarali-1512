@@ -247,7 +247,7 @@ Hello! I'm **Sharvary**, a Computer Technology student passionate about building
 </a>
 
 <a href="https://github.com/Swarali-1512/Swarali-1512/blob/main/Sharvary_Sapkal_Resume.pdf">
-<img src="https://img.shields.io/badge/Resume-View%20CV-6E40C9?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Resume-View%20CV-6E40C9?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
 </a>
 
 </p>
