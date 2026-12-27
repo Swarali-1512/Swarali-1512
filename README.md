@@ -16,38 +16,6 @@
 
 ---
 
-## ⚡ Developer Dashboard
-
-```yaml
-name: Sharvary Nilesh Sapkal
-role: Aspiring Software Developer
-location: Navi Mumbai, India
-
-education:
-  field: Computer Technology
-  diploma_score: 94.59%
-
-professional_interests:
-  - Software Development
-  - Full Stack Development
-  - Artificial Intelligence
-  - Application Development
-
-currently_building:
-  project: WorkForce Pro
-  focus: Workforce Attendance & Payroll Management
-  technologies: React, Material UI, Python, Flask
-
-currently_learning:
-  - React Development
-  - Backend Development
-  - REST APIs
-  - Data Structures & Algorithms
-
-career_goal: AI-Powered Application Developer
-```
-
----
 
 ## 🧑‍💻 About Me
 
@@ -251,7 +219,7 @@ Hello! I'm **Sharvary**, a Computer Technology student passionate about building
   <a href="https://www.instagram.com/sharvary_sapkal/">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white"/>
   </a>
-  <a href="https://github.com/Swarali-1512/Swarali-1512/blob/main/Sharvary_Sapkal_Resume.pdf">
+  <a href="https://github.com/Swarali-1512/Swarali-1512/raw/main/Sharvary_Sapkal_Resume.pdf">
     <img src="https://img.shields.io/badge/Resume-View-6C5CE7?style=flat-square&logo=adobeacrobatreader&logoColor=white"/>
   </a>
  <a href="https://portfolio-gamma-tawny-58.vercel.app/">
